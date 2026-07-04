@@ -1,16 +1,15 @@
 # Thinspace
 
-**Thinspace** is a shared narrative universe. This repository is the home for all stories set within it - across whatever medium each one happens to take.
+**Thinspace** is a shared narrative universe. This repository homes all stories set within it - across whatever medium each one happens to take.
 
-The name comes from the physics of the setting: interstellar travel depends on *seams*, the "thin spots" where the ordinary matter-layer of the universe and a parallel anti-layer briefly touch. Everything in this world - its powers, its species, its trade and its secrets - grows out of that thin space between things.
+The name comes from the physics of the setting: interstellar travel depends on *seams*, the "thin spots" where the ordinary matter-layer of the universe and a parallel anti-layer briefly touch. Lots of things in this world - its powers, its species, its trade and its secrets - grows out of that thin space between things.
 
 ## What lives here
 
-The repo is organized around one principle: the world is shared, the projects are not.
+The repo is organized around this: the world is shared, the projects are not.
 
-- **`/world/`** - the canon. Setting, species, factions, technologies, and the
-  rules that hold them together. This is the single source of truth. Any project
-  in this repo may draw on it, and changes here ripple everywhere.
+- **`/world/`** - the canon. Setting, species, factions, technologies, etc. Any project
+  in this repo may draw on it.
 - **Project folders** (e.g. **`/qs-grill/`**) - individual works. Each one is a
   self-contained story that *consumes* the world but doesn't own it. A project
   may introduce its own characters, locations, tone, and plot, but it should
@@ -25,9 +24,11 @@ thinspace/
 │   ├── world-setting.md    geography, politics, technologies
 │   ├── main-powers.md      the major powers
 │   └── main-species.md     the playable/populating species
-└── qs-grill/          ← a project: "Phineas' Quasi-Stellar Luxodo Emporium & Grill" (video game)
-    ├── story-tone.md
-    └── characters/
+├── craft-references/  ← essays on writing craft & criticism (reference reading)
+├── qs-grill/          ← a project: "Phineas' Quasi-Stellar Luxodo Emporium & Grill" (video game)
+│   ├── story-tone.md
+│   └── characters/
+└── ...
 ```
 
 ## The world in brief
@@ -53,4 +54,4 @@ See `/world/` for the full detail behind any of these.
 
 - Prose and notes are written in Markdown.
 - Canon lives in `/world/`; anything project-specific lives in its project folder.
-- When world facts and a project seem to disagree, `/world/` wins - update the project, or (if the world is genuinely wrong or incomplete) update the world.
+- When world facts and a project seem to disagree, `/world/` wins. But if the world is genuinely wrong or incomplete, update the world.
