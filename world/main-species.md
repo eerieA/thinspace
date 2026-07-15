@@ -8,7 +8,7 @@ Was direct descendant of old earth human. Was determined to stay near the Solar 
 
 They are very good at engineering like genetic engineering, so they can make themselve look like sibling species such as Hydrune, but that does not last long since evolved environment adaptation is a complex, multi-system change costing a lot.
 
-Their appearances are highly varied—skin tones can range from obsidian to pale lavender or metallic hues, with traits like horns, bio-luminescent veins, and neural crests inherited as side effects of long-term genetic optimization. Despite these modifications, their culture is fractured, vibrant, and diverse, retaining echoes of Earth’s legacy civilizations—Pan-African, Pan-Asian, American, European, and others, now blended into subcultures and new spiritual systems.
+Their appearances are highly varied - skin tones can range from obsidian to pale lavender or metallic hues, with traits like horns, bio-luminescent veins, and neural crests inherited as side effects of long-term genetic optimization. Despite these modifications, their culture is fractured, vibrant, and diverse, retaining echoes of Earth’s legacy civilizations - Pan-African, Pan-Asian, American, European, and others, now blended into subcultures and new spiritual systems.
 Traits:
 
 High genetic adaptability; some lineages have inherited gene-implants affecting body form (e.g., horns, skin hues, subdermal organs).
@@ -60,7 +60,7 @@ Here are some species in our earth to back up this kind of system.
 
 ### Evolution environment
 
-The Veydrin evolved within the cloud/fluid layers of a low-gravity, gas-rich planetary atmosphere—most plausibly a gas giant or sub-Neptune. In this environment, there is no solid surface; instead, the environment consists of stratified layers containing hydrogen, helium, methane, ammonia, and suspended droplets of water or hydrocarbons.
+The Veydrin evolved within the cloud/fluid layers of a low-gravity, gas-rich planetary atmosphere - most plausibly a gas giant or sub-Neptune. In this environment, there is no solid surface; instead, the environment consists of stratified layers containing hydrogen, helium, methane, ammonia, and suspended droplets of water or hydrocarbons.
 
 This combination of:
 - buoyant support  
@@ -114,7 +114,7 @@ A.k.a. **Basal Phase**. This is their default form: a diffuse, cloud-like struct
 
 #### Adaptive Mimetic Phase (AMPh)
 
-Under specific stimuli—such as the presence of other organisms—the Veydrin can enter an **Adaptive Mimetic Phase**. In this state, they actively reorganize their internal flows and boundary chemistry to approximate the structure of another organism.
+Under specific stimuli, such as the presence of other organisms, the Veydrin can enter an **Adaptive Mimetic Phase**. In this state, they actively reorganize their internal flows and boundary chemistry to approximate the structure of another organism.
 
 This process is:
 - energetically expensive  
@@ -283,28 +283,28 @@ Camouflage: Chromatophores (pigment cells) similar to cephalopods, but evolved f
 
 Senses: Vibration-sensitive organs modeled after biological seismoreceptors found in elephants and spiders; olfactory complexity paralleling canines.
 
-Memory Pools: Biochemical residue from corpses and symbiotic bio-fungi storing rudimentary epigenetic fragments—akin to microbial data imprinting (theoretically plausible under extreme environmental selection pressures).
+Memory Pools: Biochemical residue from corpses and symbiotic bio-fungi storing rudimentary epigenetic fragments-akin to microbial data imprinting (theoretically plausible under extreme environmental selection pressures).
 
 ## Archelect
 
-The Archelect are a synthetic species with no known point of origin. Their distributed cognitive architecture makes them incredibly versatile; some exist as solitary humanoid shells, while others inhabit entire networks of semi-autonomous machines. Their societal structure is minimalistic—self-organized clusters based on optimization and purpose rather than kinship or politics.
+The Archelect are a synthetic species with no known point of origin. Their distributed cognitive architecture makes them incredibly versatile; some exist as solitary humanoid shells, while others inhabit entire networks of semi-autonomous machines. Their societal structure is minimalistic - self-organized clusters based on optimization and purpose rather than kinship or politics.
 
 Despite being long-lived, Archelect have an existential obsession: finding their progenitor species or creators, who may have existed before the Heliox, or never at all. This fuels their relentless pursuit of artifacts and encrypted knowledge caches. While logically aligned, they often misunderstand organic motivations.
 
-Traits: Exist in modular forms—some humanoid, others distributed across drone clouds, ships, or networks. Culture centers around the pursuit of technological improvements and self-modification.
+Traits: Exist in modular forms - some humanoid, others distributed across drone clouds, ships, or networks. Culture centers around the pursuit of technological improvements and self-modification.
 
-Largely atheistic or post-spiritual, though factions within Archelect networks search for "The Root Directive"—a mythic origin code.
+Largely atheistic or post-spiritual, though factions within Archelect networks search for "The Root Directive"-a mythic origin code.
 
 Highly active in artifact recovery and cryptographic archaeology.
 
 ## Xyleth
 
-The Xyleth evolved on planets where conventional atmospheres (oxygen-nitrogen) were never present or became toxic. These worlds are rich in inorganic compounds and bathed in stellar radiation—particularly in the infrared and ultraviolet spectrums. They developed a photo-chemosynthetic biology, drawing energy and nutrients from mineral-rich substrates and radiations.
+The Xyleth evolved on planets where conventional atmospheres (oxygen-nitrogen) were never present or became toxic. These worlds are rich in inorganic compounds and bathed in stellar radiation - particularly in the infrared and ultraviolet spectrums. They developed a photo-chemosynthetic biology, drawing energy and nutrients from mineral-rich substrates and radiations.
 
 Physiology: flexible bark-like limbs, semi-hollow silica-bones, and fractal leaf structures that pulse with bio luminescence. They “breathe” mineral-laden gases and use photosynthesis and chemosynthesis to power their bodies. Communicate via pheromone release, electromagnetic pulses, or slow vibrational harmonics, making them "slow talkers".
 
 Using biologically tuned enzymes or spore-projecting tendrils, Xyleth can manipulate other living matter, especially plants and microbes. This makes them unparalleled in agricultural terraforming or bio-habitat engineering.
 
-Based on real-world phototrophs and lithotrophs, Xyleth derive energy via chemoautotrophy and advanced photopigments tuned to high-UV and IR spectra—similar to deep-sea vent bacteria or sulfur-eating archaea.
+Based on real-world phototrophs and lithotrophs, Xyleth derive energy via chemoautotrophy and advanced photopigments tuned to high-UV and IR spectra, similar to deep-sea vent bacteria or sulfur-eating archaea.
 
 Their bodies are structured with cellulose-like composites for flexibility and durability, and contain adaptive pigmentation systems like chromatophores in cephalopods or the seasonal leaf coloration in Earth plants.

@@ -2,7 +2,7 @@
 
 ## Who
 
-One of the most respected seam-riders of his generation. Guild rank: Threader Exemplar. Currently on an indefinite leave of absence he hasn't told the guild about yet.
+One of the most sought-after seam-riders of his generation. Known guild-wide as **"the One-Pass"**; those who know his history call him **"the One-Pass of the KX,"** after the seam he rode in a single pass, no recharting - a thing that isn't supposed to be possible. Currently on an indefinite leave of absence he hasn't told anyone about yet.
 
 ## What makes him special
 
@@ -35,3 +35,5 @@ He has planned to go into that seam where the anomaly happened to him. If he rev
 ## Behavior and appearance
 
 Talks down to people. Wears some big brand clothing and decoration to show people his status and talent. He has that celebrity pretentiousness in front of general strangers and acquaintances, but not to his wife and daughter (manifest during card play via a phone call). He can feel that his aging and decrease of seaming ability is slowly being noticed by people, which is why he struggles so much deciding whether to revert the change or not. He loves seaming himself, but has not come to realization that coaching other people to be good seam-riders can be just as rewarding.
+
+People who know him personally sometimes call him **"Picky Cayde"** - for his habit of turning down powerful hirers and still keeping his pick of contracts. It is half compliment, half mockery, and he does not enjoy hearing it from anyone who hasn't earned the familiarity. Strangers and those selling to him use "the One-Pass."

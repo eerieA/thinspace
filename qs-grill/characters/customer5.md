@@ -26,7 +26,7 @@ Very attentively observe organic customers’ orders, their eating habits, socia
 
 ## Obstacle
 
-The chassis keeps auto-optimizing — choosing the most efficient path between the door and her table, defaulting to the highest-calorie option on the menu, scheduling her next three actions before she's decided on the first one. She is fighting herself, in every small moment, trying to be a little lost. She has forgotten how to do that.
+The chassis keeps auto-optimizing - choosing the most efficient path between the door and her table, defaulting to the highest-calorie option on the menu, scheduling her next three actions before she's decided on the first one. She is fighting herself, in every small moment, trying to be a little lost. She has forgotten how to do that.
 
 ## Stakes
 

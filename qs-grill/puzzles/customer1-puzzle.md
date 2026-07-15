@@ -43,7 +43,7 @@ TROTGI uses many tabs (Names, Prints, Controls, Events, etc). We use three to ke
 
 | Blank | Answer | Evidence source (fragment) |
 | :--- | :--- | :--- |
-| The diner | Cayde Mirrell | Notebook flyleaf; guild-rank monogram on his (big-brand) coat (customer1.md:37) |
+| The diner | Cayde Mirrell | Notebook flyleaf; "One-Pass" monogram on his (big-brand) coat (customer1.md:37) |
 | The server | the robot | Serving log; the squeak (story-tone.md:89) |
 | The voice on the phone | his daughter | Phone bubbles - the pretension drops here, the tell (customer1.md:39) |
 
@@ -116,7 +116,7 @@ Cayde-specific instance.
 
 Phineas has Cayde read cold: a famous man performing largeness to cover a private loss (customer1.md:37-39) - which is *Phineas' own move*, one huckster clocking another. That mirror is why his read here is sharp. But he does *not* voice the mirror - the drop stays a professional, not personal, observation. Drops are rare game-wide, and we don't want Phineas spends his own past too fast or too early.
 
-- Top of card phase (patter): he receives the Threader Exemplar like visiting royalty and undersells the diner in the same breath - "The great Cayde Mirrell, gracing the Luxodo. Mind the booth, the leather's ambitious." He *knows* Cayde is here chasing a meal-order superstition, and sells him the special instead of saying so.
+- Top of card phase (patter): he receives the One-Pass like visiting royalty and undersells the diner in the same breath - "The great Cayde Mirrell, the One-Pass himself, gracing the Luxodo. Mind the booth, the leather's ambitious." He *knows* Cayde is here chasing a meal-order superstition, and sells him the special instead of saying so.
 
 - End of puzzle phase - the drop (*seam-lean* flag). Cayde refuses to go home and chooses "one more order." Phineas doesn't warn him and doesn't approve. The drop is a professional read. The huckster briefly telling the plain truth about his trade, no self in it, no sell. It costs him nothing to say. His read is aimed at a category ("the ones who stay"), leaving Cayde free to recognize himself in it or not.
 
@@ -192,7 +192,7 @@ Craft rules for writing more of these:
 
 Short, ledger-like, escalating. Present them out of order in the scene. The player re-sequences them, and the re-sequencing teaches the theme just like in TROTGI. Here are some examples.
 
-> [flyleaf] C. Mirrell. Threader Exemplar. If found, do not read the meal
+> [flyleaf] C. Mirrell. The One-Pass of the KX. If found, do not read the meal
 > logs. They are not what they look like.
 
 > [early page, confident] Method holds. Log every plate, every word, every
@@ -254,8 +254,8 @@ It addresses everyone as "Valued Patron" per the owner's instruction, but it can
 > nine seconds ahead. Please hold." *(holds; squeak)* "Thank you for holding. It
 > was worth it."
 
-> [when Cayde name-drops his guild rank] "Noted, Threader Exemplar. Our loyalty
-> program does not have a tier for that. It has: Bronze, Silver, and Grill.
+> [when Cayde name-drops the One-Pass of the KX] "Noted, One-Pass of the KX. Our
+> loyalty program does not have a tier for that. It has: Bronze, Silver, and Grill.
 > You are Grill. Everyone is Grill."
 
 > [serving the dessert-that-is-also-the-last-course] "Course five of five,
