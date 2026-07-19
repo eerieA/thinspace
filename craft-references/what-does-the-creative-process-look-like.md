@@ -1,6 +1,6 @@
 # What Does The Creative Process Actually Look Like?
 
-Source: file:///C:/Users/ninja/Desktop/What%20Does%20The%20Creative%20Process%20Actually%20Look%20Like_.htm
+Source: https://mapuc.substack.com/p/what-does-the-creative-process-actually
 
 ### A chat on creative expression, developing our POV, sources of inspiration, sharing our work, and more. An exchange with Erifili from Crystal Clear.
 
