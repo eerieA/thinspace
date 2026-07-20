@@ -1,4 +1,6 @@
-# Finn Xandana (K'tharr)
+# Dur'gess-of-the-Still-Water (K'tharr)
+
+Formal name Dur'gess-of-the-Still-Water; the clan and her soldiers use the full-form Dur'gess. Her children call her Dovv, a stubby, almost gentle short-form nobody else is allowed. The gap between the two names is the gap between the warrior and the mother.
 
 ## Who
 
@@ -10,7 +12,7 @@ She certainly is tough, being a seasoned soldier and warrior. But she becomes so
 
 ## External want
 
-She was recently defeated by a young ambitious cadet in a duel. According to the tradition in her clan, this means she is not worthy to be a warrior and should sacrifice herself to feed her offspring. That sounds less brutal than it actually is, because in modern times older adults or elders just need to step into an arena, fight to death and then be dissolved into strains of memory fiber, which will be returned to the clan’s memory pool. But Finn want to delay this “home-coming” procedure. She tries to find a way to survive the arena long enough to return her remains only to her children. There were mysterious precedences before, and she has been looking into them.
+She was recently defeated by a young ambitious cadet in a duel. According to the tradition in her clan, this means she is not worthy to be a warrior and should sacrifice herself to feed her offspring. That sounds less brutal than it actually is, because in modern times older adults or elders just need to step into an arena, fight to death and then be dissolved into strains of memory fiber, which will be returned to the clan’s memory pool. But Dur'gess want to delay this “home-coming” procedure. She tries to find a way to survive the arena long enough to return her remains only to her children. There were mysterious precedences before, and she has been looking into them.
 
 ## Inner need
 

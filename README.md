@@ -23,11 +23,13 @@ thinspace/
 ├── world/             ← shared canon (used by every project)
 │   ├── world-setting.md    geography, politics, technologies
 │   ├── main-powers.md      the major powers
-│   └── main-species.md     the playable/populating species
+│   ├── main-species.md     the playable/populating species
+│   └── character-name-rules.md  naming rules per species
 ├── craft-references/  ← essays on writing craft & criticism (reference reading)
 ├── qs-grill/          ← a project: "Phineas' Quasi-Stellar Luxodo Emporium & Grill" (video game)
 │   ├── story-tone.md
-│   └── characters/
+│   ├── characters/
+│   └── ...
 └── ...
 ```
 

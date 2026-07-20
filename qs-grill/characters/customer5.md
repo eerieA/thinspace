@@ -1,8 +1,8 @@
-# THEOREM (Archelect)
+# DERIVE-LALANDE REV-TWO (Archelect)
 
 ## Who
 
-An Archelect who formerly existed as the integrated navigation and systems intelligence of a 40,000-ton capital vessel. She was "decanted" (her word) into a single humanoid chassis after the ship was decommissioned. The chassis is fully functional. She finds it very quiet.
+An Archelect who formerly existed as the integrated navigation and systems intelligence of a 40,000-ton capital vessel. She was "decanted" (her word) into a single humanoid chassis after the ship was decommissioned. The chassis is fully functional. She finds it very quiet. The "Lalande" in her name is from the ship's last posting, the Lalande 21185 system.
 
 ## What makes her special
 

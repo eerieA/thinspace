@@ -1,4 +1,4 @@
-# LUXIDGE (Heliox)
+# CAESIVANE (Heliox)
 
 ## Who
 
@@ -14,14 +14,14 @@ To complete the guide. Currently on issue seventeen of a planned twenty-two. To 
 
 ## Inner need
 
-To come to terms with the fact that the one it loves is no longer there, but to help continue her legacy, Luxidge has to approach carbon-based-life food from a carbon-based-life’s lenses, not a Heliox’s.
+To come to terms with the fact that the one it loves is no longer there, but to help continue her legacy, Caesivane has to approach carbon-based-life food from a carbon-based-life’s lenses, not a Heliox’s.
 
 ## Motive
 
 It thinks in an exotic curio shop and diner like Phineas’, it could find some secret recipe for analyzing carbon-based-life “taste frequencies”.
 
 ## Method
-Extremely detailed notes. Asks diners specific and occasionally unnerving questions - *"You decelerated your consumption when the person across from you laughed. Can you explain the mechanism?"* Their review of Phineas' signature dish reportedly made a FES trade minister cry. Luxidge logged this as a positive indicator.
+Extremely detailed notes. Asks diners specific and occasionally unnerving questions - *"You decelerated your consumption when the person across from you laughed. Can you explain the mechanism?"* Their review of Phineas' signature dish reportedly made a FES trade minister cry. Caesivane logged this as a positive indicator.
 
 ## Obstacle
 
