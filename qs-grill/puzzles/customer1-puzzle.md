@@ -90,7 +90,7 @@ Word banks (correct answer first; the rest are the traps):
 | 4 (his belief) | keep the gift and go home | *revert the change*; *keep the ability*; *find the pattern* |
 | 5 (the truth) | which one to lose | *revert the change*; *keep the ability*; *find the pattern* |
 
-The trap is that blanks 4 and 5 share three distractors - *revert the change / keep the ability / find the pattern*. A player running on Cayde's logic will try to plug those into blank 5. The only tile that completes the sentence truthfully is which one to lose. Solving the puzzle is the act of discovering his theory is empty. Diagnosis-before-fix, staged as gameplay.
+The trap is that blanks 4 and 5 share three distractors - *revert the change / keep the ability / find the pattern*. A player running on Cayde's logic will try to plug those into blank 5. The only tile that completes the sentence truthfully is which one to lose. Solving the puzzle is the act of discovering his theory is empty.
 
 ---
 
@@ -110,21 +110,17 @@ Neither beat says he *solved* his problem. Both restate the same truth: he chose
 
 ## Phineas bookend
 
-Cayde's level opens and closes with Phineas ([../characters/phineas.md](../characters/phineas.md)),
-the recurring pattern across the game. Character is in his sheet; this is the
-Cayde-specific instance.
+A few minutes after the man sat down, Phineas has Cayde read through: a famous man performing largeness to cover a private loss (customer1.md:37-39). This is familiar to Phineas, "huckster's minds think alike". But he does not voice the mirror. His drop here stays a professional observation. (We don't want Phineas spends his own past too fast or too early.)
 
-Phineas has Cayde read cold: a famous man performing largeness to cover a private loss (customer1.md:37-39) - which is *Phineas' own move*, one huckster clocking another. That mirror is why his read here is sharp. But he does *not* voice the mirror - the drop stays a professional, not personal, observation. Drops are rare game-wide, and we don't want Phineas spends his own past too fast or too early.
+- Top of card phase (patter): he receives the One-Pass like visiting royalty and undersells the diner in the same breath. "Well well well, if it isn't the great Cayde Mirrell, the One-Pass himself gracing my humble establishment. Mind the booth, it's held together by reputation." He knows Cayde is here chasing a meal-order superstition, but sells him the special like he does not.
 
-- Top of card phase (patter): he receives the One-Pass like visiting royalty and undersells the diner in the same breath - "The great Cayde Mirrell, the One-Pass himself, gracing the Luxodo. Mind the booth, the leather's ambitious." He *knows* Cayde is here chasing a meal-order superstition, and sells him the special instead of saying so.
+- End of puzzle phase, the drop (*seam-lean* flag). Cayde refuses to go home and chooses "one more order." Phineas doesn't warn him and doesn't approve. The drop is a professional read. The huckster briefly telling the plain truth about his trade, no self in it, no sell. It costs him nothing to say.
 
-- End of puzzle phase - the drop (*seam-lean* flag). Cayde refuses to go home and chooses "one more order." Phineas doesn't warn him and doesn't approve. The drop is a professional read. The huckster briefly telling the plain truth about his trade, no self in it, no sell. It costs him nothing to say. His read is aimed at a category ("the ones who stay"), leaving Cayde free to recognize himself in it or not.
-
-  > PHINEAS: "You want one more. Sure." *(sets the check down, doesn't move)* "Funny thing. Half my regulars order one-more. Not 'cause they're hungry - the hungry ones don't hang around." *(a shrug, the sell gone)* "I don't know why. Above my pay grade, and I own the place." *(then, brushing it off, back in gear)* "Anyway. Cutlery's on the left. Holler if the machine forgets you exist." *(turns to go - stops)* "...That's a feature. Not because I wrote its scripts wrong."
+  > PHINEAS: "You want one more. Sure." *(sets the check down, doesn't move)* "Funny thing. Half my regulars order one-more. Not 'cause they're hungry, the hungry ones don't hang around." *(a shrug, the sell gone)* "I don't know why. Above my pay grade, and I own the place." *(then, brushing it off, back in gear)* "Anyway. Cutlery's on the left. Holler if the machine forgets you exist." *(turns to go, stops)* "...That's a feature. Not because I wrote its scripts wrong."
 
   The robot double-back: he hands the tone to the machine and physically leaves before the moment can turn on him.
 
-- End of puzzle phase - no drop (*family-lean* flag). Cayde's own post-solve line ("...I just go home, and I let the rest go dark") is the truth-teller for this branch, so Phineas stays out. The withheld drop is characterization: a man who avoids being seen.
+- End of puzzle phase, no drop (*family-lean* flag). Cayde's own post-solve line ("...I just go home, and I let the rest go dark") is the truth-teller for this branch, so Phineas stays out. The withheld drop is characterization: a man who avoids being seen.
 
 > Writer note: This way each ending gets one honest voice. Family-lean has Cayde's own truth.
 > Seam-lean had no truth-teller, so Phineas supplies one as a detached trade observation.
@@ -237,7 +233,7 @@ To the robot server (public voice - the pretension):
 
 > "Do you know who I *was*? ... Am. Who I am."
 
-The robot's replies (the comic foil). The house server (story-tone.md:89) is the deadpan straight-machine. It is rigidly literal and unbothered. It never mocks Cayde and never gets the joke; it just tries, with total sincerity, to reconcile his temporal nonsense against a predefined customer-service script (it is intelligent but not an Archelect). The humor is in the gap. This robot keeps Cayde's dignity by taking him completely seriously, insdead of talking back with wacky anger or sacarsim and such.
+The robot's replies (the comic foil). The house server (story-tone.md:89) is the deadpan straight-machine. It is rigidly literal and unbothered. It never mocks Cayde and never gets the joke; it just tries, with total sincerity, to reconcile his temporal nonsense against a predefined customer-service script (it is intelligent but not quite sentient like an Archelect). This robot keeps Cayde's dignity by taking him completely seriously, insdead of talking back with wacky anger or sacarsim and such.
 
 It addresses everyone as "Valued Patron" per the owner's instruction, but it cannot tell cheap from fine. It squeaks from one of its "feet" (a wheel) from time to time, punctuating Cayde's solemn lines.
 
@@ -281,8 +277,8 @@ It addresses everyone as "Valued Patron" per the owner's instruction, but it can
 
 On the phone (private voice - pretension gone):
 
-> "Ilia. Sweetheart. Say that again - no, wait, I already -" *(the reply bubble
-> floats above the question)* "- I heard you before you said it. I always do
+> "Ilia. Sweetheart. I won't miss - no, wait, I already had been -" *(the reply bubble
+> floats above the question "why weren't you at the anniversary")* "- I heard you before you said it. I always do
 > now. That's the problem, that's exactly the -"
 
 > "Tell your mother I'm close. Tell her I found the way to solve the problem." *(beat)* "Wait, wait
