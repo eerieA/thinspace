@@ -10,6 +10,18 @@ The E&G is unofficially his safe haven, the one place the world is sized correct
 
 > 1: The animated show Rick and Morty, Season 4, Episode 2, *The Old Man and the Seat*.
 
+## Want
+
+To be right about a stranger, out loud, before the proof comes in, and to run the little show that proves it. He reads a customer across the counter, calls what they're running from, and wants the puzzle to vindicate the call. The read is the last performance he still lets himself give, and being right is the applause.
+
+Surface and achievable per scene: a scene can grant it (he nails the read) or deny it (the rare miss). It *agrees* with the need below instead of opposing it, which is what a want should do. The friction comes when a customer reads *him* back and the show stops being fun (see Obstacle).
+
+To feed this want without hunting people down, he runs the VIP service: a grandiose brochure broadcast over the public network that most of the galaxy dismisses and a certain kind of person answers. The ad self-selects the eccentric and the haunted, so the filtering does his research for him. He tells himself he just runs ads and people come. He built a machine so he never has to admit he goes looking. Whether a given VIP booking actually earns the deeper show he decides at the table, on a whim; some he just serves fries to and cashes out, bored. Mechanism, brochure copy, and reservation form live in [../lore/vip-service.md](../lore/vip-service.md).
+
+## Need
+
+The reading is how he avoids being read. The want feeds the wound: every accurate call on someone else is a turn not spent looking at himself. Do not resolve this early. See Obstacle.
+
 ## What makes him special
 
 Talking less sharpened his read. Years behind the counter, listening more than pitching, and he can clock what almost any customer (any species) is actually running from. Usually fast, usually right. Not a mind-reader; a bartender's read scaled up over a strange galaxy. He is wrong rarely, and the rare miss matters. (It should cost him, or surprise him when it happens. Keep a few up our sleeves for stories that need him fallible).
@@ -20,13 +32,13 @@ His favorite trick nowadays: he reads you accurately and sells you something any
 
 Phineas is not a foil the way the robot server is. His humor is "understands too well, and deflects with patter." Two gears:
 
-- **Default: the patter (the underdog-huckster bit).** He spins the cheap into the luxurious and half-apologizes for it in the same breath - the "& Grill" vibe made verbal. Upsells fries (or other mundane snacks in the eyes of a human) as a delicacy, calls a worn-out once-glamorous booth the VIP suite, undercuts his own boasts. He puts the grandeur and the shabbiness on the same object or in one sentence, he knows it, and he's selling it anyway. This is how he lives now, 91% of the time.
+- **Default: the patter (the underdog-huckster bit).** He spins the cheap into the luxurious and half-apologizes for it in the same breath, the "& Grill" vibe made verbal. Upsells fries (or other mundane snacks in the eyes of a human) as a delicacy, seats you in the grand Cosmodrome Suite and never mentions that the booth is worn through, undercuts his own boasts. He puts the grandeur and the shabbiness on the same object or in one sentence, he knows it, and he's selling it anyway. This is how he lives now, 91% of the time.
 
 - **The drop.** For specific customers or specific beats, the patter stops. He says the one true thing he has read. Then, most of the time, he picks the bit right back up before the moment can turn on *him*. The drop is rare and it is the emotional payload. Overuse it and he becomes a wise mentor, which he is not. He is a man who avoids being seen and occasionally slips.
 
   Two things keep the drop from tipping into mentor-wisdom:
-  - It can be detached, not confessional. A drop is not always warm. It can be a flat *trade observation* with no self in it - true, aimed at a category. He can see his own reflection in a customer and still not voice it (Cayde's seam-lean bookend is this mode - see customer1-puzzle.md.)
-  - He states the read and refuses to explain it. A line like "I don't know why - above my pay grade, and I own the place" lets him land a truth *and* decline the insight in the same breath. Declining to be wise is how he stays honest without becoming an Obi-Wan.
+  - It can be detached, not confessional. A drop is not always warm. It can be a flat *trade observation* with no self in it: true, aimed at a category. He can see his own reflection in a customer and still not voice it (Cayde's seam-lean bookend is this mode, see customer1-puzzle.md.)
+  - He states the read and refuses to explain it. A line like "I don't know why. Above my pay grade, and I own the place" lets him land a truth *and* decline the insight in the same breath. Declining to be wise is how he stays honest without becoming an Obi-Wan.
 
 ## Method (how a bookend scene runs)
 
@@ -47,7 +59,7 @@ The bookend dialogue for each level lives with that level, in the customer's `*-
 
 | Customer | His read on them | Patter beat | Drop? |
 | :--- | :--- | :--- | :--- |
-| Cayde (1) | performer hiding a private loss - *his own move* | receives him as royalty, sells the special | seam-lean → drops (trade read); family-lean → withholds → [../puzzles/customer1-puzzle.md](../puzzles/customer1-puzzle.md) |
+| Cayde (1) | performer hiding a private loss, *his own move* | receives him as royalty, sells the special | seam-lean → drops (trade read); family-lean → withholds → [../puzzles/customer1-puzzle.md](../puzzles/customer1-puzzle.md) |
 | Dray (2) | *(tbd)* | *(tbd)* | *(tbd)* |
 | (3) | *(tbd)* | *(tbd)* | *(tbd)* |
 | (4) | *(tbd)* | *(tbd)* | *(tbd)* |

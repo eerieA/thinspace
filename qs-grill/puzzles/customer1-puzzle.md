@@ -13,7 +13,7 @@ Design decisions regarding clue fragments and relation with card play:
 
 ## The tableau (frozen scene)
 
-One dinner at Phineas' VIP suite, shown as a single still scene. The dishes are out of order time-wise, because that is how Cayde's temporal stutter (customer1.md:9) makes him experience time. For example, the scene can show him eating one of the dish that would be there a few minutes later but not there now, so it looks like he is eating air. The comedy and the clue are the fused, in that the scene is *wrong* in ways the player can see.
+One dinner in Phineas' Cosmodrome Suite, shown as a single still scene. The dishes are out of order time-wise, because that is how Cayde's temporal stutter (customer1.md:9) makes him experience time. For example, the scene can show him eating one of the dish that would be there a few minutes later but not there now, so it looks like he is eating air. The comedy and the clue are the fused, in that the scene is *wrong* in ways the player can see.
 
 Visual gags as evidence (each is a tile source):
 
@@ -112,7 +112,11 @@ Neither beat says he *solved* his problem. Both restate the same truth: he chose
 
 A few minutes after the man sat down, Phineas has Cayde read through: a famous man performing largeness to cover a private loss (customer1.md:37-39). This is familiar to Phineas, "huckster's minds think alike". But he does not voice the mirror. His drop here stays a professional observation. (We don't want Phineas spends his own past too fast or too early.)
 
-- Top of card phase (patter): he receives the One-Pass like visiting royalty and undersells the diner in the same breath. "Well well well, if it isn't the great Cayde Mirrell, the One-Pass himself gracing my humble establishment. Mind the booth, it's held together by reputation." He knows Cayde is here chasing a meal-order superstition, but sells him the special like he does not.
+- Top of card phase (patter): he receives the One-Pass like visiting royalty and walks him into the Cosmodrome Suite. The room is genuinely grand, with a great view (facing a beautiful nebula or planet, TBD); but the booth inside it is split down the middle, one cushion held with tape that has itself been re-taped. Phineas presents the wreck like a throne and never once names the flaw. He knows Cayde is here chasing a meal-order superstition, but sells him the special like he does not.
+
+  > PHINEAS: "Well well well, if it isn't the great Cayde Mirrell, the One-Pass himself, gracing my humble establishment." *(sweeps a hand at the torn booth as if unveiling it)* "Your table. Fifty years of the finest posteriors in the sector chose this exact spot. Mind the seat, it's held together by reputation." *(and, entirely unbothered)* "Best view in the place."
+
+  Cayde clocks the shabby booth first and the natural read is *the window's a scam too, painted on*. Then the dome does what the brochure promised (vip-service.md, brochure) and the view is even better than promised. Phineas gives it no triumphant line; if he speaks at the turn he undersells it. "Cloud cover's lifted. You caught us on a good night." He relabels a permanent spectacle as a lucky fluke, very typical of him.
 
 - End of puzzle phase, the drop (*seam-lean* flag). Cayde refuses to go home and chooses "one more order." Phineas doesn't warn him and doesn't approve. The drop is a professional read. The huckster briefly telling the plain truth about his trade, no self in it, no sell. It costs him nothing to say.
 
